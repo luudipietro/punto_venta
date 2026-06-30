@@ -1,0 +1,11 @@
+[project]
+name = "punto-venta"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.18.5",
+    "fastapi[standard]>=0.138.2",
+    "sqlalchemy>=2.0.51",
+]
