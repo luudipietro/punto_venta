@@ -17,4 +17,17 @@ class SQLAlchemyCategoryRepository(ICategoryRepository):
         self.db.add(category)
         self.db.commit()
         self.db.refresh(category)
+        return 
+    
+    def update(self, category: Category, update_data: dict) -> Category:
+        # Actualizamos solo los campos que vienen en el diccionario
+        for key, value in update_data.items():
+            setattr(category, key, value)
+        
+        self.db.commit()
+        self.db.refresh(category)
         return category
+
+    def delete(self, category: Category) -> None:
+        self.db.delete(category)
+        self.db.commit()

@@ -14,3 +14,10 @@ class ICategoryRepository(ABC):
     @abstractmethod
     def create(self, category: Category) -> Category:
         pass
+    @abstractmethod
+    def update(self, category: Category, update_data: dict) -> Category:
+        pass
+
+    @abstractmethod
+    def delete(self, category: Category) -> None:
+        pass
